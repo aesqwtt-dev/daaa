@@ -1,0 +1,234 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.deti1{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    justify-content: start;
+    gap: 10px;
+    padding: 10px ;
+}
+.deti2{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    gap: 10px;
+    display: flex;
+    padding: 10px ;
+}
+.deti3{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    justify-content: start;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    padding: 10px 0px;
+}
+.deti4{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 10px ;
+}
+.deti5{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+    padding: 10px ;
+}
+.d6{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px ;
+}
+.d67{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 10px ;
+}
+.d7{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    justify-content: end;
+    gap: 10px;
+    padding: 10px ;
+}
+.d87{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    justify-content: start;
+    gap: 10px;
+    padding: 10px ;
+}
+.d98{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    justify-content: ;
+    flex-wrap: wrap;
+    align-content: end;
+    gap: 10px;
+    padding: 10px ;
+}
+.d23{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 10px;
+    padding: 10px ;
+}
+.d234{
+    background-color: blueviolet;
+    border: 2px solid red;
+    border-radius: 10px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px ;
+}
+.Otes{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 20px 150px;
+}
+.minivnuki1{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
+.minivnuki2{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
+.minivnuki3{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
+.minivnuki4{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
+.minivnuki5{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
+.minivnuki6{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
+.minivnuki7{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
+.minivnuki8{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
+.minivnuki9{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
+.minivnuki10{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
+.minivnuki11{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
+.minivnuki12{
+    background-color: yellow;
+    border: 2px solid brown;
+    border-radius: 15px;
+    width: 50px;
+    height: 50px;
+}
